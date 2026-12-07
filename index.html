@@ -1,0 +1,645 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shaista's Universe ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+
+body{
+  background:#f8e8ed;
+  color:#77475c;
+  font-family:'Cormorant Garamond',serif;
+  overflow-x:hidden;
+}
+
+:root{
+  --pink:#e9a9bd;
+  --rose:#a65f7c;
+  --cream:#fff8f3;
+  --silver:#e8d9e4;
+}
+
+/* GALAXY BACKGROUND */
+
+.universe{
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(ellipse at 50% 12%,#654b6b 0%,transparent 42%),
+    radial-gradient(ellipse at 10% 40%,#b982a2 0%,transparent 40%),
+    radial-gradient(ellipse at 90% 65%,#bb91ad 0%,transparent 40%),
+    linear-gradient(180deg,#382c4c,#a77c9c 35%,#f2cbd8 75%,#fff0ed);
+}
+
+.stars{
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background-image:
+  radial-gradient(2px 2px at 15% 12%,white 99%,transparent),
+  radial-gradient(2px 2px at 65% 24%,white 99%,transparent),
+  radial-gradient(2px 2px at 80% 44%,#ffe5ee 99%,transparent),
+  radial-gradient(2px 2px at 35% 58%,white 99%,transparent),
+  radial-gradient(2px 2px at 90% 80%,white 99%,transparent);
+  background-size:180px 180px;
+  animation:twinkle 4s infinite alternate;
+}
+
+@keyframes twinkle{
+  from{opacity:.25}
+  to{opacity:.9}
+}
+
+/* FLOWERS */
+
+.flower-side{
+  position:absolute;
+  z-index:2;
+  font-size:29px;
+  line-height:1.6;
+  width:50px;
+  opacity:.95;
+  filter:drop-shadow(0 2px 8px #d68da9);
+}
+
+.left-flower{left:0;top:0}
+.right-flower{right:0;top:80px;text-align:right}
+
+.flower-side span{
+  display:block;
+  animation:sway 5s ease-in-out infinite;
+}
+
+@keyframes sway{
+  50%{transform:rotate(12deg) translateY(-5px)}
+}
+
+/* FLOATING ELEMENTS */
+
+.float{
+  position:absolute;
+  animation:float 6s ease-in-out infinite;
+  pointer-events:none;
+}
+
+@keyframes float{
+  50%{transform:translateY(-18px) rotate(8deg)}
+}
+
+.moon{top:95px;right:12%;font-size:55px}
+.planet{top:360px;left:8%;font-size:40px}
+.butterfly{top:500px;right:12%;font-size:32px}
+.star-decoration{top:780px;left:12%;font-size:35px}
+
+/* NAVIGATION */
+
+nav{
+  position:sticky;
+  top:9px;
+  z-index:20;
+  display:flex;
+  justify-content:center;
+  gap:5px;
+  width:fit-content;
+  max-width:96%;
+  margin:12px auto;
+  padding:10px 13px;
+  border:1px solid #ffffff9c;
+  border-radius:40px;
+  background:#fff5f0b8;
+  backdrop-filter:blur(15px);
+  box-shadow:0 5px 25px #56374b33;
+}
+
+nav a{
+  text-decoration:none;
+  color:#75485d;
+  font-size:15px;
+  padding:6px 9px;
+}
+
+/* HERO */
+
+.hero{
+  min-height:92vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:50px 20px 90px;
+  position:relative;
+  color:#fff6f5;
+}
+
+.hero-content{
+  position:relative;
+  z-index:3;
+  max-width:650px;
+}
+
+.eyebrow{
+  font-family:'Playfair Display',serif;
+  font-style:italic;
+  letter-spacing:5px;
+  font-size:13px;
+  color:#f9dce7;
+}
+
+.hero h1{
+  font-family:'Great Vibes',cursive;
+  font-size:clamp(75px,17vw,125px);
+  font-weight:400;
+  line-height:1.15;
+  color:#ffe9ed;
+  text-shadow:0 0 15px #fff,0 0 35px #ed9cbd;
+  margin-top:20px;
+}
+
+.hero h2{
+  font-family:'Great Vibes',cursive;
+  font-size:clamp(38px,9vw,65px);
+  line-height:1.2;
+  font-weight:400;
+  color:#ffe0eb;
+  text-shadow:0 0 18px #fff5;
+}
+
+.hero p{
+  font-size:18px;
+  letter-spacing:3px;
+  margin:25px 0 35px;
+  color:#fff1f4;
+}
+
+.enter{
+  border:1px solid #fff;
+  background:linear-gradient(120deg,#eeb2c6,#c980a5);
+  color:white;
+  padding:15px 35px;
+  border-radius:40px;
+  font-family:'Cormorant Garamond',serif;
+  font-size:20px;
+  box-shadow:0 0 30px #f3b2d3a6;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.enter:hover{transform:scale(1.07)}
+
+/* GARDEN WORLD */
+
+.garden{
+  position:relative;
+  padding:30px 20px 90px;
+  background:
+    radial-gradient(ellipse at top,#fff0f1 0%,transparent 55%),
+    linear-gradient(180deg,#f4d5df,#fcece9 50%,#f5d9e2);
+}
+
+.garden:before,.garden:after{
+  content:"🌹  🌸  🌷  🌸  🌹";
+  position:absolute;
+  font-size:22px;
+  opacity:.8;
+  left:0;
+  right:0;
+  text-align:center;
+  letter-spacing:5px;
+}
+
+.garden:before{top:0}
+.garden:after{bottom:10px}
+
+/* DECORATIVE FRAME */
+
+.frame{
+  position:relative;
+  max-width:600px;
+  margin:45px auto;
+  padding:38px 25px;
+  text-align:center;
+  background:linear-gradient(145deg,#fffaf5eF,#fbe6edee);
+  border:2px solid #fff;
+  border-radius:35px;
+  outline:1px solid #d9a9bb;
+  outline-offset:-9px;
+  box-shadow:
+    0 10px 35px #a66c8020,
+    inset 0 0 25px #fff;
+}
+
+.frame:before{
+  content:"✧ ❀ ✧";
+  display:block;
+  font-size:22px;
+  color:#c1839c;
+  margin-bottom:12px;
+}
+
+.frame h2{
+  font-family:'Great Vibes',cursive;
+  font-size:52px;
+  font-weight:400;
+  color:#a65f7c;
+  margin-bottom:15px;
+}
+
+.frame p{
+  font-size:21px;
+  line-height:1.7;
+}
+
+/* MEMORY */
+
+.date{
+  font-family:'Playfair Display',serif;
+  color:#b16f8b;
+  font-size:24px;
+  margin:15px;
+}
+
+.memory-row{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:13px;
+  max-width:600px;
+  margin:30px auto;
+}
+
+.memory{
+  padding:24px 9px;
+  border-radius:22px;
+  background:#fff9f5d9;
+  border:1px solid white;
+  box-shadow:0 5px 20px #b47b9120;
+  font-size:19px;
+  color:#88536b;
+}
+
+.memory div{
+  font-size:35px;
+  margin-bottom:10px;
+}
+
+/* REASONS */
+
+.reason{
+  max-width:540px;
+  margin:14px auto;
+  background:#fff9f5e8;
+  border:1px solid white;
+  border-radius:20px;
+  padding:19px;
+  text-align:center;
+  font-size:21px;
+  color:#88536b;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.reason:hover{
+  background:#f8dce6;
+  transform:translateY(-3px);
+}
+
+.hidden{
+  display:none;
+  font-style:italic;
+  padding-top:12px;
+  color:#a65f7c;
+}
+
+.reason.active .hidden{display:block}
+
+/* GIFTS */
+
+.gift{
+  max-width:450px;
+  margin:25px auto;
+  padding:30px;
+  background:linear-gradient(145deg,#fffaf4,#f5dce8);
+  border-radius:30px;
+  border:2px solid white;
+  box-shadow:0 10px 30px #a66c8020;
+}
+
+.gift .icon{font-size:65px}
+
+.gift button{
+  background:#cb8aa6;
+  border:1px solid white;
+  color:white;
+  border-radius:30px;
+  padding:12px 28px;
+  font-size:19px;
+  margin-top:18px;
+}
+
+.gift-message{
+  display:none;
+  padding-top:20px;
+  font-size:21px;
+  line-height:1.7;
+}
+
+/* FINAL */
+
+.final{
+  padding:90px 20px;
+  text-align:center;
+  color:#fff7f7;
+  background:
+    radial-gradient(ellipse at center,#b27c9d,#48364e);
+  position:relative;
+}
+
+.final h2{
+  font-family:'Great Vibes',cursive;
+  font-size:clamp(55px,12vw,85px);
+  color:#ffe5ed;
+  text-shadow:0 0 25px #fff;
+}
+
+.final p{
+  font-size:21px;
+  line-height:1.8;
+  margin-top:20px;
+}
+
+.final .ending{
+  font-family:'Great Vibes',cursive;
+  font-size:40px;
+  margin-top:30px;
+}
+
+/* FOOTER */
+
+footer{
+  text-align:center;
+  padding:28px;
+  background:#f6dce5;
+  font-size:19px;
+  color:#88536b;
+}
+
+/* MOBILE */
+
+@media(max-width:450px){
+  nav{gap:0;padding:8px 7px}
+  nav a{font-size:13px;padding:6px}
+  .hero{min-height:90vh}
+  .frame{padding:35px 19px}
+  .frame h2{font-size:46px}
+  .memory-row{gap:9px}
+  .memory{font-size:17px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="universe">
+
+<div class="stars"></div>
+
+<div class="flower-side left-flower">
+<span>🌹</span><span>🌸</span><span>🌷</span>
+<span>🌹</span><span>🌸</span><span>🌷</span>
+<span>🌹</span><span>🌸</span>
+</div>
+
+<div class="flower-side right-flower">
+<span>🌸</span><span>🌹</span><span>🌷</span>
+<span>🌸</span><span>🌹</span><span>🌷</span>
+<span>🌸</span><span>🌹</span>
+</div>
+
+<div class="float moon">☾</div>
+<div class="float planet">🪐</div>
+<div class="float butterfly">🦋</div>
+<div class="float star-decoration">✧</div>
+
+<!-- NAVIGATION -->
+
+<nav>
+<a href="#home">⌂ Home</a>
+<a href="#about">♡ About</a>
+<a href="#memories">✧ Memories</a>
+<a href="#wishes">♡ Wishes</a>
+</nav>
+
+<!-- HERO -->
+
+<header class="hero" id="home">
+<div class="hero-content">
+
+<div class="eyebrow">WELCOME TO</div>
+
+<h1>Shaista's ♡</h1>
+
+<h2>Universal Galaxy</h2>
+<h2>Fairytale Garden</h2>
+
+<p>A LITTLE UNIVERSE, JUST FOR YOU ♡</p>
+
+<button class="enter" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">
+✧ Enter Her World →
+</button>
+
+</div>
+</header>
+
+<!-- CONTINUOUS GARDEN -->
+
+<main class="garden">
+
+<section id="about">
+<div class="frame">
+<h2>A Special Day</h2>
+
+<div class="date">07 December ✧</div>
+
+<p>
+Some days are special, some people are special.
+And then there are people who make an ordinary
+day feel like a little fairytale just like you 🫶🏻.
+<br><br>
+Today, this entire universe celebrates YOU. ♡
+</p>
+</div>
+</section>
+
+<section id="memories">
+<div class="frame">
+<h2>A Garden of Memories</h2>
+<p>Every beautiful story deserves its own little universe.</p>
+
+<div class="memory-row">
+<div class="memory">
+<div>🌷</div>
+Sweet Moments
+</div>
+<div class="memory">
+<div>🦋</div>
+Little Smiles
+</div>
+<div class="memory">
+<div>🌸</div>
+Golden Days
+</div>
+<div class="memory">
+<div>✨</div>
+Beautiful Memories
+</div>
+</div>
+</div>
+</section>
+
+<section id="reasons">
+<div class="frame">
+<h2>Why You're Special</h2>
+<p>Some little stars have messages for you. Tap to discover!</p>
+</div>
+
+<div class="reason" onclick="this.classList.toggle('active')">
+✧ Your Beautiful Soul
+<div class="hidden">You deserve every beautiful thing life has to offer. ♡</div>
+</div>
+
+<div class="reason" onclick="this.classList.toggle('active')">
+✧ Your Little Magic
+<div class="hidden">One side eye enough to make someone shut up 😶‍🌫.</div>
+</div>
+
+<div class="reason" onclick="this.classList.toggle('active')">
+✧ Your Own Universe
+<div class="hidden">Keep shining because the world needs your sparkle🫵🏻.</div>
+</div>
+</section>
+
+<section id="gifts">
+<div class="frame">
+<h2>A Little Surprise</h2>
+<p>A tiny gift is waiting somewhere in this garden.</p>
+</div>
+
+<div class="gift">
+<div class="icon">🎁</div>
+<h2 style="font-family:'Great Vibes';font-weight:400;color:#a65f7c;font-size:43px">Open Your Gift</h2>
+
+<button onclick="openGift()">Unwrap ♡</button>
+
+<div class="gift-message" id="giftMessage">
+May your life be filled with happiness, endless
+opportunities, peaceful moments and dreams
+that come true and also marry with vicky jiju in future.
+<br><br>
+You deserve the whole universe! ♡
+</div>
+</div>
+</section>
+
+<section id="wishes">
+<div class="frame">
+<h2>Alfaaz-e-Dil</h2>
+
+<p>
+Dear Shaista,
+<br><br>
+Happy Birthday! ♡
+<br><br>
+May Allah bless you with happiness, peace,
+good health and beautiful moments.
+May every new chapter of your life bring
+something wonderful.
+<br><br>
+Always be same dramatic girl like beofre i wished for🥹stay safe cuz someone is wishing to be with you for whole life or ab aise me kand karte rahogi acchi bt nhi haina ladli..!!🫣
+  aise hi hoor ki pari bane raho hoor ki padi nhi ok !! 
+  ekdam mast mast transitions banao maze kro 🫶🏻
+  mood ni khrb karna apna kbhi 
+  stay blessed sada suhagan raho putri 🫳🏻
+  or sorry late ho gaya website me thoda issue hora tha hehe...hope u like this lil efforts
+  HAPPIEST BIRTHDAY DARLING
+<br><br>
+Keep glowing, keep growing and never
+forget how special you are.
+<br><br>
+With lots of love and duas.
+</p>
+
+<h2 style="margin-top:25px">Happy Birthday ♡</h2>
+</div>
+</section>
+
+</main>
+
+<!-- FINAL GALAXY -->
+
+<section class="final">
+<h2>Happy Birthday, Shaista ♡</h2>
+
+<p>
+Kabhi socha na tha, koi itna apna ban jayega
+Ek anjaana sa rishta dil ke itne kareeb aa jayegi 🫠
+
+Shayad tumhe andaaza bhi nahi tum kitni khaas ho
+Meri kuch khoobsurat yaadon mein tumhara bhi ek ehsaas hai, tumhara saath mere bure waqt me bhi ek pyr ehsaas ha ♥️
+
+Waqt badle, raaste badlein, par ek dua rahegi
+Teri zindagi hamesha khushiyon se bhari rahegi...!!🫂
+
+Aur haan itni bhi kya khoobsurat hona 🤌🏻
+Thoda hum jaise logon ke liye bhi charm chhod jaana! ♡
+</p>
+
+<div class="ending">In every universe, keep shining ✧</div>
+</section>
+
+<footer>
+Made with love ♡
+<br>
+07 December
+</footer>
+
+</div>
+
+<script>
+function openGift(){
+ const msg=document.getElementById('giftMessage');
+ msg.style.display=msg.style.display==='block'?'none':'block';
+ hearts();
+}
+
+function hearts(){
+ for(let i=0;i<18;i++){
+  const el=document.createElement('div');
+  el.innerHTML=['♡','✧','🌸','🦋'][Math.floor(Math.random()*4)];
+  el.style.position='fixed';
+  el.style.left=Math.random()*100+'vw';
+  el.style.top='-30px';
+  el.style.zIndex='99';
+  el.style.pointerEvents='none';
+  el.style.fontSize=(15+Math.random()*20)+'px';
+  el.style.animation='fall 5s linear forwards';
+  document.body.appendChild(el);
+  setTimeout(()=>el.remove(),5000);
+ }
+}
+
+const style=document.createElement('style');
+style.textContent=`
+@keyframes fall{
+ to{transform:translateY(105vh) rotate(360deg);opacity:0}
+}`;
+document.head.appendChild(style);
+</script>
+
+</body>
+</html>
